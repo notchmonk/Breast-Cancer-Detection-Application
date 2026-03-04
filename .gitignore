@@ -1,0 +1,51 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime outputs
+*.log
+*.out
+*.err
+audit_log.jsonl
+clinician_feedback.jsonl
+
+# Local environment files
+.env
+.env.*
+
+# Model artifacts / large binaries (generated)
+rf_model.pkl
+shap_explainer.pkl
+
+# Optional local data dumps
+*.csv
+*.parquet
